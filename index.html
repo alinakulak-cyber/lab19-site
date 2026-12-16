@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Мій улюблений предмет - Головна</title>
-   <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
 
@@ -26,13 +26,27 @@
         <strong>Швидкий перехід по сторінці:</strong>
         <a href="#why">Чому саме інформатика?</a> |
         <a href="#skills">Мої навички</a> |
-        <a href="#comparison">Порівняння з іншими предметами</a>
+        <a href="#comparison">Порівняння з іншими предметами</a> |
+        <a href="#feedback">Відгук про сайт</a>
     </div>
 
-    <section id=«why»> <h2>Чому інформатика - мій улюблений предмет?</h2> <div class=«multi-col»> <p><strong>Інформатика</strong> - це не просто робота за комп’ютером, а вміння мислити алгоритмічно, знаходити нестандартні рішення та перетворювати ідеї на реальні цифрові продукти.</p> <p>Мені подобається, що результати своєї роботи можна побачити миттєво: написаний код одразу оживає на екрані, а кожна нова тема відкриває ще більше можливостей для творчості й аналізу.</p> <p>Сучасні технології постійно змінюються, тому вивчати інформатику ніколи не буває нудно: сьогодні ти розбираєшся зі структурою вебсторінок, а завтра вже створюєш власні корисні сервіси та автоматизації.</p> </div> </section>
+    <!-- Інформер: поточна дата та час (динамізація JavaScript) -->
+    <div class="informer-box">
+        <div>Сьогодні: <span id="current-date">...</span></div>
+        <div>Поточний час: <span id="current-time">...</span></div>
+    </div>
+
+    <section id="why">
+        <h2>Чому інформатика - мій улюблений предмет?</h2>
+        <div class="multi-col">
+            <p><strong>Інформатика</strong> - це не просто робота за комп’ютером, а вміння мислити алгоритмічно, знаходити нестандартні рішення та перетворювати ідеї на реальні цифрові продукти.</p>
+            <p>Мені подобається, що результати своєї роботи можна побачити миттєво: написаний код одразу оживає на екрані, а кожна нова тема відкриває ще більше можливостей для творчості й аналізу.</p>
+            <p>Сучасні технології постійно змінюються, тому вивчати інформатику ніколи не буває нудно: сьогодні ти розбираєшся зі структурою вебсторінок, а завтра вже створюєш власні корисні сервіси та автоматизації.</p>
+        </div>
+    </section>
 
     <section id="skills">
-        <h2>Головні причини мого інтересу (маркований список)</h2>
+        <h2>Головні причини мого інтересу</h2>
         <ul>
             <li><strong>Творчість та логіка:</strong> поєднання точних розрахунків із дизайном.</li>
             <li><strong>Практична користь:</strong> навички, які потрібні у будь-якій сучасній професії.</li>
@@ -74,12 +88,87 @@
                 </tr>
             </tbody>
         </table>
+    </section>
+
+    <!-- Форма зворотного зв'язку (ЛР №21) -->
+    <section id="feedback">
+        <h2>Залишити відгук про сайт</h2>
+        <form name="feedbackForm" action="#" method="post" onsubmit="handleFormSubmit(event)">
+            <fieldset>
+                <legend>Форма зворотного зв'язку</legend>
+
+                <div class="form-group">
+                    <label for="userName">Ваше ім'я:</label>
+                    <input type="text" id="userName" name="userName" placeholder="Введіть ваше ім'я" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="userEmail">Електронна пошта:</label>
+                    <input type="email" id="userEmail" name="userEmail" placeholder="example@mail.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="favoriteTopic">Який розділ сайту сподобався найбільше?</label>
+                    <select id="favoriteTopic" name="favoriteTopic">
+                        <option value="main">Головна сторінка</option>
+                        <option value="topics">Теми та технології</option>
+                        <option value="schedule">Розклад занять</option>
+                        <option value="gallery">Ресурси та фото</option>
+                    </select>
+                </div>
+
+                <div class="form-group inline-options">
+                    <label>Як ви оцінюєте дизайн сайту?</label>
+                    <label><input type="radio" name="rating" value="5" checked> Відмінно</label>
+                    <label><input type="radio" name="rating" value="4"> Добре</label>
+                    <label><input type="radio" name="rating" value="3"> Нормально</label>
+                </div>
+
+                <div class="form-group inline-options">
+                    <label>Що вам цікаво вивчати в інформатиці?</label>
+                    <label><input type="checkbox" name="interest" value="html" checked> HTML / CSS</label>
+                    <label><input type="checkbox" name="interest" value="js"> JavaScript</label>
+                    <label><input type="checkbox" name="interest" value="python"> Python</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="userComment">Ваш коментар або побажання:</label>
+                    <textarea id="userComment" name="userComment" rows="4" placeholder="Напишіть ваш відгук..."></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <input type="submit" value="Надіслати відгук">
+                    <input type="reset" value="Очистити форму">
+                </div>
+            </fieldset>
+        </form>
         <p><a href="#top">↑ Повернутися на початок сторінки</a></p>
     </section>
 
     <footer>
-        <p>&copy; 2026 Сайт виконано в рамках самостійної роботи. Всі права захищено.</p>
+        <p>&copy; 2026 Автор сайту: <strong>Кулак Аліна</strong> | Тел.: +38 (0XX) XXX-XX-XX</p>
+        <p>Соціальні мережі: <a href="https://github.com/alinakulak-cyber" target="_blank">GitHub</a> | <a href="https://t.me/" target="_blank">Telegram</a></p>
     </footer>
+
+    <script>
+        // Оновлення дати та часу (інформер)
+        function updateDateTime() {
+            const now = new Date();
+            const dateOptions = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            document.getElementById('current-date').textContent = now.toLocaleDateString('uk-UA', dateOptions);
+            document.getElementById('current-time').textContent = now.toLocaleTimeString('uk-UA');
+        }
+        updateDateTime();
+        setInterval(updateDateTime, 1000);
+
+        // Обробка відправки форми
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('userName').value;
+            alert('Дякуємо, ' + name + '! Ваш відгук успішно прийнято.');
+            event.target.reset();
+        }
+    </script>
 
 </body>
 </html>
